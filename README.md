@@ -5,6 +5,21 @@
 
 ---
 
+## 🎯 Deliverables & Submission Dashboard
+
+Here are the links to all the required submission components for this project assignment:
+
+| Deliverable | Link / Resource | Description |
+| :--- | :--- | :--- |
+| **🚀 Deployed Application** | [lexsearchaiproject.streamlit.app](https://lexsearchaiproject.streamlit.app/) | Deployed UI of the legal search and Q&A system |
+| **📁 GitHub Repository** | [github.com/JaspinderKaurWalia26/lexsearch_ai_project](https://github.com/JaspinderKaurWalia26/lexsearch_ai_project) | Checked-in project source code (excluding credentials/secrets) |
+| **⚙️ Development Prompts** | [development_prompts.md](development_prompts.md) | Compiled list of prompts used during coding and guardrail enforcement |
+| **📊 Golden Set** | [golden_set.csv](golden_set.csv) | 100 evaluation queries + expected ground truth answers |
+| **📐 Architecture Diagram** | [system_architecture.png](system_architecture.png) | High-level architectural flowchart of the RAG pipeline |
+| **📝 Approach Document** | [architecture_document.md](architecture_document.md) | Summary of design choices, statutory chunking, and search logic |
+
+---
+
 ## 📸 Overview
 
 LexSearch AI is a full-stack RAG (Retrieval-Augmented Generation) application that lets you ask plain-English questions over a corpus of US federal legal and tax documents. It combines:
@@ -95,8 +110,8 @@ us_tax_legal_rag/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/us_tax_legal_rag.git
-cd us_tax_legal_rag
+git clone https://github.com/JaspinderKaurWalia26/lexsearch_ai_project.git
+cd lexsearch_ai_project
 ```
 
 ---
