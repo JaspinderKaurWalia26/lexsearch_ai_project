@@ -1,0 +1,28 @@
+# Core API + parsing
+fastapi
+uvicorn
+pymupdf
+pydantic
+python-dotenv
+
+# LLM
+groq
+
+# Search
+chromadb
+sentence-transformers
+rank-bm25          
+
+# LangChain
+langchain
+langchain-groq
+langchain-community
+langchain-huggingface
+
+# Evaluation 
+pandas
+requests            
+pdfplumber
+networkx
+ragas
+datasets              # required by ragas internally

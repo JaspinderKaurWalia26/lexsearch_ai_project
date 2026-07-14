@@ -1,0 +1,59 @@
+# ============================================================
+# LexSearch AI — .gitignore
+# ============================================================
+
+# ----- SENSITIVE FILES (Never push these) -----
+.env
+*.env
+.env.*
+
+# ----- LARGE DATA FILES (Skip for now, handle with LFS later) -----
+backend/data/processed/chroma_db/
+backend/data/processed/bm25_index.pkl
+
+
+# ----- VIRTUAL ENVIRONMENT -----
+backend/venv/
+frontend/venv/
+venv/
+env/
+.venv/
+ENV/
+
+# ----- PYTHON -----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+.Python
+
+# ----- LOGS -----
+backend/logs/
+*.log
+
+# ----- OS FILES -----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ----- IDE / EDITOR -----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ----- BUILD ARTIFACTS -----
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# ----- JUPYTER -----
+.ipynb_checkpoints/
+
+# ----- TEMP FILES -----
+*.tmp
+*.bak
+*.orig
